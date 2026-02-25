@@ -1,0 +1,148 @@
+# **Netflix Originals Data Analysis Using MySQL**
+
+## **1. Introduction**
+
+With the rapid growth of streaming platforms, data analysis plays a crucial role in understanding content trends, audience preferences, and performance metrics. This project focuses on analyzing Netflix Originals data using MySQL to extract meaningful insights related to genres, IMDb ratings, and runtime characteristics.
+
+The purpose of this project is to demonstrate practical SQL skills including data import, joins, aggregation, filtering, ranking, and subqueries while performing real-world analytical tasks.
+
+---
+
+## **2. Objectives**
+
+The main objectives of this project are:
+
+* To import and manage CSV datasets in MySQL.
+* To analyze Netflix Originals based on genre and IMDb score.
+* To identify top-performing titles and longest runtime movies.
+* To perform relational analysis using JOIN operations.
+* To apply SQL concepts such as GROUP BY, HAVING, ORDER BY, LIMIT, WINDOW FUNCTIONS, and SUBQUERIES.
+* To derive insights useful for content evaluation and decision making.
+
+---
+
+## **3. Dataset Description**
+
+The project uses two datasets:
+
+### **3.1 Netflix_Originals Dataset**
+
+Contains information about Netflix Original titles, including:
+
+* Title
+* Genre ID
+* Runtime (minutes)
+* IMDb Score
+* Language
+* Premiere Date
+
+### **3.2 Genre_Details Dataset**
+
+Contains mapping information:
+
+* Genre ID
+* Genre Name
+
+These datasets are linked using **GenreID** as the primary relationship key.
+
+---
+
+## **4. Tools and Technologies Used**
+
+* **Database System:** MySQL Server 8.0
+* **Client Tool:** MySQL Workbench
+* **Data Format:** CSV files
+* **Output Format:** Excel (.xlsx) and screenshots
+* **Operating System:** Windows
+
+---
+
+## **5. Methodology**
+
+The project was completed in the following steps:
+
+1. Created a new database named **netflix_project**.
+2. Created tables for Netflix Originals and Genre Details.
+3. Imported CSV datasets using MySQL Workbench Import Wizard.
+4. Verified data integrity using SELECT queries.
+5. Executed analytical SQL queries to extract insights.
+6. Exported results and documented findings.
+
+---
+
+## **6. SQL Analysis Performed**
+
+### **6.1 Average IMDb Score per Genre**
+
+Calculated the mean IMDb rating for each genre using GROUP BY.
+
+### **6.2 Genres with Average IMDb Score Above 7.5**
+
+Filtered genres with high performance using HAVING.
+
+### **6.3 Titles Sorted by IMDb Score**
+
+Listed all Netflix Originals in descending order of IMDb ratings.
+
+### **6.4 Top 10 Longest Netflix Originals**
+
+Identified movies with the highest runtime using ORDER BY and LIMIT.
+
+### **6.5 Titles with Corresponding Genres**
+
+Joined both tables to display movie titles along with their genre names.
+
+### **6.6 Ranking Titles Within Each Genre**
+
+Used a **window function (RANK)** to rank movies based on IMDb score within each genre.
+
+### **6.7 Titles Above Overall Average IMDb Score**
+
+Used a **subquery** to compare each title’s score with the overall average.
+
+### **6.8 Number of Titles per Genre**
+
+Counted total Netflix Originals in each genre.
+
+### **6.9 Genres with More Than Five High-Rated Titles**
+
+Filtered genres containing more than five titles with IMDb score above 8.
+
+### **6.10 Top 3 Genres with Highest Average IMDb Score**
+
+Identified the top-performing genres along with the number of titles.
+
+---
+
+## **7. Key Findings**
+
+* Documentary and Concert Film genres showed relatively higher average IMDb scores.
+* A small number of genres dominate the Netflix Originals catalog.
+* Several titles exceed the overall IMDb average, indicating strong audience reception.
+* Runtime varies significantly across titles, with some movies exceeding 200 minutes.
+* Window ranking helps identify the best-performing titles within each genre.
+
+---
+
+## **8. Conclusion**
+
+This project successfully demonstrates how MySQL can be used to analyze real-world entertainment datasets. Through SQL queries involving joins, aggregations, ranking, and subqueries, meaningful insights were extracted from the Netflix Originals dataset.
+
+The analysis highlights genre performance, top-rated content, and distribution trends, providing a practical example of how SQL supports data-driven decision making in media platforms.
+
+---
+
+## **9. Future Scope**
+
+* Perform time-based analysis using Premiere Date.
+* Include visualization dashboards using Power BI or Tableau.
+* Expand dataset with viewer ratings and watch statistics.
+* Implement stored procedures for automated reporting.
+
+---
+
+## **10. References**
+
+* Netflix Originals Dataset (provided for academic use)
+* MySQL Documentation: https://dev.mysql.com/doc/
+* MySQL Workbench User Guide

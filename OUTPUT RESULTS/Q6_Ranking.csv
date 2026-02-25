@@ -1,0 +1,585 @@
+Title,GenreID,IMDBScore,Rank_in_Genre
+"David Attenborough: A Life on Our Planet",G1,9.0,1
+"Emicida: AmarElo - It's All For Yesterday",G1,8.6,2
+"Winter on Fire: Ukraine's Fight for Freedom",G1,8.4,3
+"Dancing with the Birds",G1,8.3,4
+"Cuba and the Cameraman",G1,8.3,4
+13th,G1,8.2,6
+Seaspiracy,G1,8.2,6
+"The Three Deaths of Marisela Escobedo",G1,8.2,6
+"Disclosure: Trans Lives on Screen",G1,8.2,6
+"Rising Phoenix",G1,8.1,10
+"My Octopus Teacher",G1,8.1,10
+"Chasing Coral",G1,8.1,10
+"Struggle: The Life and Lost Art of Szukaiski",G1,8.0,13
+Icarus,G1,7.9,14
+"A Secret Love",G1,7.9,14
+"The Ivory Game",G1,7.9,14
+"Crip Camp: A Disability Revolution",G1,7.7,17
+"Jim & Andy: The Great Beyond - Featuring a Very Special, Contractually Obligated Mention of Tony Cliffton ",G1,7.7,17
+"Brene Brown: The Call to Courage",G1,7.7,17
+Quincy,G1,7.6,20
+"Tell Me Who I Am",G1,7.6,20
+"Rolling Thunder Revue: A bob Dylan Story by Martin Scorsere",G1,7.6,20
+"The Social Dilemma",G1,7.6,20
+"What Happened, Miss Simone?",G1,7.6,20
+"The Bleeding Edge",G1,7.6,20
+"Athlete A",G1,7.6,20
+"The White Helmets",G1,7.5,27
+"Reversing Roe",G1,7.5,27
+"Blackpink: Light Up the Sky",G1,7.5,27
+"Joan Didion: The Center Will Not Hold",G1,7.5,27
+"Homecoming: A Film by Beyonce",G1,7.5,27
+"Dick Johnson Is Dead",G1,7.5,27
+"City of Joy",G1,7.5,27
+"The Speed Cubers",G1,7.4,34
+"The Black Godfather",G1,7.4,34
+Shirkers,G1,7.4,34
+"Period. End of Sentence.",G1,7.4,34
+"Miss Americana",G1,7.4,34
+"Long Shot",G1,7.4,34
+"Fire in Paradise",G1,7.4,34
+"American Factory",G1,7.4,34
+Tig,G1,7.4,34
+"They'll Love Me When I'm Dead",G1,7.4,34
+"Father Soldier Son",G1,7.3,44
+"Get Me Roger Stone",G1,7.3,44
+"The Death and Life of Marsha P. Johnson",G1,7.3,44
+"Team Foxcatcher",G1,7.3,44
+"Sky Ladder: The Art of Cai Guo-Qiang",G1,7.3,44
+"The Other One: The Long Strange Trip of Bob Weir",G1,7.3,44
+"Mucho Mucho Amor: The Legend of Walter Mercado",G1,7.3,44
+"ReMastered: Massacre at the Stadium",G1,7.3,44
+"Secrets of the Saqqara Tomb",G1,7.3,44
+"ReMastered: The Two Killings of Sam Cooke",G1,7.3,44
+Extremis,G1,7.3,44
+Zion,G1,7.2,55
+"The Edge of Democracy",G1,7.2,55
+"Into the Inferno",G1,7.2,55
+"American Murder: The Family Next Door",G1,7.2,55
+"Audrie & Daisy",G1,7.2,55
+"Fyre: The Greatest Party That Never Happened",G1,7.2,55
+"Ladies First",G1,7.2,55
+"LA Originals",G1,7.2,55
+"Joshua: Teenager vs. Superpower",G1,7.1,63
+"Circus of Books",G1,7.1,63
+"Keith Richards: Under the Influence",G1,7.1,63
+"ReMastered: Tricky Dick & the Man in Black",G1,7.1,63
+"El Pepe: A Supreme Life",G1,7.1,63
+"My Beautiful Broken Brain",G1,7.1,63
+"Dance Dreams: Hot Chocolate Nutcracker",G1,7.1,63
+"One of Us",G1,7.1,63
+"Ram Dass, Going Home",G1,7.1,63
+"Rooting for Roona",G1,7.1,63
+"End Game",G1,7.1,63
+"Guillermo Vilas: Settling the Score",G1,7.1,63
+"The Great Hack",G1,7.1,63
+Evelyn,G1,7.1,63
+"Grass Is Greener",G1,7.1,63
+"Knock Down the House",G1,7.1,63
+"Los Tigres del Norte at Folsom Prison",G1,7.0,79
+"ReMastered: Devil at the Crossroads",G1,7.0,79
+Pele,G1,7.0,79
+"Feminists: What Were They Thinking?",G1,7.0,79
+"Operation Varsity Blues: The College Admissions Scandal",G1,7.0,79
+"ReMastered: The Miami Showband Massacre",G1,7.0,79
+"Lorena, Light-Footed Woman",G1,7.0,79
+"Kingdom of Us",G1,7.0,79
+Resurface,G1,7.0,79
+"Gaga: Five Foot Two",G1,7.0,79
+"ReMastered: The Lion's Share",G1,7.0,79
+"Bigflo & Oli: Hip Hop Frenzy",G1,6.9,90
+"Seeing Allred",G1,6.9,90
+"Amanda Knox",G1,6.9,90
+Laerte-se,G1,6.9,90
+"Biggie: I Got a Story to Tell",G1,6.9,90
+"ReMastered: Who Shot the Sheriff?",G1,6.9,90
+"Spelling the Dream",G1,6.9,90
+"The Claudia Kishi Club",G1,6.9,90
+"All in My Family",G1,6.8,98
+"Saving Capitalism",G1,6.8,98
+"The Trader",G1,6.8,98
+Becoming,G1,6.8,98
+"Tony Parker: The Final Shot",G1,6.8,98
+"A Love Song for Latasha",G1,6.8,98
+"GIMS: On the Record",G1,6.8,98
+"Have a Good Trip: Adventures in Psychedelics",G1,6.8,98
+Heroin(e),G1,6.8,98
+"A Life of Speed: The Juan Manuel Fangio Story",G1,6.8,98
+"Mercury 13",G1,6.8,98
+CounterPunch,G1,6.7,109
+"Hope Frozen: A Quest to Live Twice",G1,6.7,109
+"Bikram: Yogi, Guru, Predator",G1,6.7,109
+"Little Miss Sumo",G1,6.7,109
+"Parchis: The Documentary",G1,6.7,109
+"Tony Robbins: I Am Not Your Guru",G1,6.7,109
+"Giving Voice",G1,6.7,109
+"Crack: Cocaine, Corruption & Conspiracy",G1,6.7,109
+"The American Meme",G1,6.6,117
+"ReMastered: Who Killed Jam Master Jay?",G1,6.6,117
+"What Would Sophia Loren Do?",G1,6.6,117
+"Shawn Mendes: In Wonder",G1,6.6,117
+"Recovery Boys",G1,6.6,117
+"I'll Sleep When I'm Dead",G1,6.6,117
+"It Takes a Lunatic",G1,6.6,117
+"Life Overtakes Me",G1,6.5,124
+"Chadwick Boseman: Portrait of an Artist",G1,6.5,124
+"Dolly Parton: A MusiCares Tribute",G1,6.5,124
+"Nobody Speak: Trials of the Free Press",G1,6.5,124
+"A 3 Minute Hug",G1,6.5,124
+"Antoine Griezmann: The Making of a Legend",G1,6.5,124
+Birders,G1,6.4,130
+"The Mars Generation",G1,6.4,130
+"My Own Man",G1,6.4,130
+"Two Catalonias",G1,6.4,130
+"Strong Island",G1,6.4,130
+"Take Your Pills",G1,6.4,130
+"Anelka: Misunderstood",G1,6.4,130
+"Murder to Mercy: The Cyntoia Brown Story",G1,6.4,130
+"John Was Trying to Contact Aliens",G1,6.4,130
+"Travis Scott: Look Mom I Can Fly",G1,6.3,139
+"Nail Bomber: Manhunt",G1,6.3,139
+"The Legend of Cocaine Island",G1,6.3,139
+"A Tale of Two Kitchens",G1,6.3,139
+Voyuer,G1,6.2,143
+"The Rachel Divide",G1,6.2,143
+"Casting JonBenet",G1,6.1,145
+"Hot Girls Wanted",G1,6.1,145
+"Notes from Dunblane: Lesson from a School Shooting",G1,5.9,147
+"The Minimalists: Less Is Now",G1,5.9,147
+"Out of Many, One",G1,5.7,149
+"One Take",G1,5.7,149
+"Why Did You Kill Me?",G1,5.6,151
+"Ghosts of Sugar Land",G1,5.5,152
+"Strip Down, Rise Up",G1,5.2,153
+"We Are One",G1,4.6,154
+"After Maria",G1,4.6,154
+"Hello Privilege. It's Me, Chelsea",G1,4.4,156
+"After the Raid",G1,4.3,157
+"Searching for Sheela",G1,4.1,158
+"Enter the Anime",G1,2.5,159
+"The Half of It",G10,6.9,1
+"Our Souls at Night",G10,6.9,1
+"Malcolm & Marie",G10,6.7,3
+"Elisa & Marcela",G10,6.6,4
+"All the Bright Places",G10,6.5,5
+Tramps,G10,6.5,5
+"Layla Majnun",G10,6.4,7
+"Holiday in the Wild",G10,6.1,8
+Rebecca,G10,6.0,9
+"Christmas Inheritance",G10,5.7,10
+"Caught by a Wave",G10,5.7,10
+"One-Way to Tomorrow",G10,5.6,12
+"Geez & Ann",G10,5.1,13
+"Paris Is Us",G10,4.6,14
+Klaus,G11,8.2,1
+"If Anything Happens I Love You",G11,7.8,2
+"Road to Roma",G11,7.7,3
+"Invader Zim: Enter the Florpus",G11,7.5,4
+"Sitara: Let Girls Dream",G11,7.3,5
+"Octonauts & the Great Barrier Reef",G11,7.3,5
+"The Road to El Camino: A Breaking Bad Movie",G11,7.2,7
+"Angela's Christmas",G11,7.1,8
+"Angela's Christmas Wish",G11,7.1,8
+"Rocko's Modern Life: Static Cling",G11,7.0,10
+"Cops and Robbers",G11,6.9,11
+"Arlo the Alligator Boy",G11,6.7,12
+"A Whisker Away",G11,6.7,12
+Blame!,G11,6.7,12
+Canvas,G11,6.5,15
+"Altered Carbon: Resleeved",G11,6.5,15
+"Sturgill Simpson Presents: Sound & Fury",G11,6.4,17
+"Over the Moon",G11,6.4,17
+"The Willoughbys",G11,6.4,17
+"Octonauts & the Caves of Sac Actun",G11,6.2,20
+"The Claus Family",G11,5.8,21
+"The Larva Island Movie",G11,5.1,22
+Fearless,G11,4.9,23
+"Sol Levante",G11,4.7,24
+"Freaks: You're One of Us",G12,5.4,1
+"Springsteen on Broadway",G13,8.5,1
+"The Irishman: In Conversation",G13,7.4,2
+"13th: A Conversation with Oprah Winfrey & Ava DuVernay",G13,7.1,3
+"Loudon Wainwright III: Surviving Twin",G13,7.1,3
+"Ma Rainey's Black Bottom: A Legacy Brought to Screen",G13,7.0,5
+"I'm No Longer Here: A Discussion with Guillermo del Toro and Alfonso Cuaron",G13,7.0,5
+"The Boys in the Band: Something Personal",G13,6.8,7
+"Rodney King",G13,5.8,8
+"American Factory: A Conversation with the Obamas",G13,5.2,9
+"The King",G14,7.2,1
+"Outlaw King",G14,6.9,2
+"Dolemite Is My Name",G15,7.3,1
+"The Dirt",G15,7.0,2
+Mank,G15,6.9,3
+"A Futile and Stupid Gesture",G15,6.8,4
+"Baggio: The Divine Ponytail",G15,6.2,5
+"Roxanne Roxanne",G15,6.2,5
+Sergio,G15,6.1,7
+"The Most Hated Woman in America",G15,6.1,7
+"Come Sunday",G15,6.0,9
+Barry,G15,5.8,10
+"Taylor Swift: Reputation Stadium Tour",G16,8.4,1
+"Ben Platt: Live from Radio City Music Hall",G16,8.4,1
+"Justin Timberlake + The Tennessee Kids",G16,7.7,3
+"Barbra: The Music, The Mem'ries, The Magic!",G16,7.5,4
+"Shawn Mendes: Live in Concert",G16,7.4,5
+"Ariana Grande: Excuse Me, I Love You",G16,6.4,6
+"Love per Square Foot",G17,7.2,1
+"To All the Boys I've Loved Before",G17,7.1,2
+"Always Be My Maybe",G17,6.8,3
+"Crazy About Her",G17,6.6,4
+"Set It Up",G17,6.5,5
+"Isi & Ossi",G17,6.4,6
+"When We First Met",G17,6.4,6
+"To All the Boys: Always and Forever",G17,6.3,8
+"I Am Not an Easy Man",G17,6.3,8
+"Alex Strangelove",G17,6.3,8
+"Someone Great",G17,6.2,11
+"The Lovebirds",G17,6.1,12
+Holidate,G17,6.1,12
+"The Kissing Booth",G17,6.0,14
+"The Princess Switch",G17,6.0,14
+"To All the Boys: P.S. I Still Love You",G17,6.0,14
+Maska,G17,5.9,17
+"A California Christmas",G17,5.8,18
+"A Christmas Prince",G17,5.8,18
+"Happy Anniversary",G17,5.8,18
+"Let It Snow",G17,5.8,18
+"Operation Christmas Drop",G17,5.8,18
+"You've Got This",G17,5.8,18
+"Rich in Love",G17,5.8,18
+"The Perfect Date",G17,5.8,18
+"Sierra Burgess Is a Loser",G17,5.8,18
+"The Kissing Booth 2",G17,5.8,18
+"The Holiday Calendar",G17,5.7,28
+"Ginny Weds Sunny",G17,5.7,28
+"Falling Inn Love",G17,5.6,30
+"Love, Guaranteed",G17,5.6,30
+"The Last Paradiso",G17,5.6,30
+"The Knight Before Christmas",G17,5.5,33
+"Love Wedding Repeat",G17,5.5,33
+"The Princess Switch: Switched Again",G17,5.4,35
+"Under the Riccione Sun",G17,5.4,35
+"A Christmas Prince: The Royal Baby",G17,5.4,35
+"A Christmas Prince: The Royal Wedding",G17,5.3,38
+"To Each, Her Own",G17,5.3,38
+Desperados,G17,5.2,40
+"Squared Love",G17,5.0,41
+"Just Say Yes",G17,4.5,42
+Whipped,G17,4.1,43
+"John Mulaney & the Sack Lunch Bunch",G18,7.5,1
+"Michael Bolton's Big, Sexy, Valentine's Day Special",G18,6.7,2
+"Sarah Cooper: Everything's Fine",G18,5.6,3
+"Kevin Hart's Guide to Black History",G18,5.5,4
+"Still Laugh-In: The Stars Celebrate",G18,5.2,5
+"Frankenstein's Monster's Monster, Frankenstein",G19,5.9,1
+"Special Correspondents",G19,5.8,2
+"Rising High",G19,5.8,2
+Mascots,G19,5.8,2
+"Raat Akeli Hai",G2,7.3,1
+"The Devil All the Time",G2,7.1,2
+"The Night Comes for Us",G2,7.0,3
+"AK vs AK",G2,6.9,4
+Calibre,G2,6.8,5
+"The Red Sea Diving Resort",G2,6.6,6
+"The Angel",G2,6.6,6
+"I'm Thinking of Ending Things",G2,6.6,6
+"Bird Box",G2,6.6,6
+"His House",G2,6.5,10
+Wheelman,G2,6.4,11
+Fractured,G2,6.4,11
+"Triple Frontier",G2,6.4,11
+"The Occupant",G2,6.4,11
+"Shimmer Lake",G2,6.3,15
+"The Outsider",G2,6.3,15
+"Time to Hunt",G2,6.3,15
+"In the Shadow of the Moon",G2,6.2,18
+"Offering to the Storm",G2,6.2,18
+"Lost Bullet",G2,6.2,18
+"Unknown Origins",G2,6.1,21
+"The Decline",G2,5.9,22
+"A Fall from Grace",G2,5.9,22
+"I Am All Girls",G2,5.8,24
+"The Woman in the Window",G2,5.7,25
+"Prime Time",G2,5.7,25
+"Velvet Buzzsaw",G2,5.7,25
+"Hold the Dark",G2,5.6,28
+"The Paramedic",G2,5.6,28
+"Red Dot",G2,5.5,30
+"Dead Kids",G2,5.5,30
+"Ride or Die",G2,5.5,30
+Guilty,G2,5.4,33
+"Dangerous Lies",G2,5.3,34
+"The Most Assassinated Woman in the World",G2,5.3,34
+Intuition,G2,5.3,34
+Clinical,G2,5.1,37
+Rebirth,G2,5.0,38
+"Mrs. Serial Killer",G2,4.8,39
+"Coin Heist",G2,4.8,39
+"Christmas Crossfire",G2,4.8,39
+"Fatal Affair",G2,4.5,42
+"The Girl on the Train",G2,4.4,43
+"Secret Obsession",G2,4.4,43
+"The Last Thing He Wanted",G2,4.3,45
+Mercy,G2,4.2,46
+"The Last Days of American Crime",G2,3.7,47
+"Dark Forces",G2,2.6,48
+"Space Sweepers",G3,6.6,1
+Oxygen,G3,6.5,2
+ARQ,G3,6.4,3
+"The Discovery",G3,6.3,4
+Spectral,G3,6.3,4
+"Project Power",G3,6.0,6
+iBoy,G3,6.0,6
+Extinction,G3,5.8,8
+TAU,G3,5.8,8
+"The Midnight Sky",G3,5.6,10
+Mute,G3,5.5,11
+"The Cloverfield Paradox",G3,5.5,11
+"Outside the Wire",G3,5.4,13
+"See You Yesterday",G3,5.2,14
+"Rim of the World",G3,5.2,14
+IO,G3,4.7,16
+"The App",G3,2.6,17
+"Lost Girls",G4,6.1,1
+"Earthquake Bird",G4,5.9,2
+"Kaali Khuhi",G4,3.4,3
+Okja,G5,7.3,1
+"The Siege of Jadotville",G5,7.2,2
+"The Old Guard",G5,6.7,3
+Extraction,G5,6.7,3
+"Mowgli: Legend of the Jungle",G5,6.5,5
+"Sand Castle",G5,6.3,6
+Polar,G5,6.3,6
+"Spenser Confidential",G5,6.2,8
+"6 Underground",G5,6.1,9
+"True Memoirs of an International Assassin",G5,5.9,10
+Ultras,G5,5.9,10
+"Point Blank",G5,5.7,12
+"The Do-Over",G5,5.7,12
+"Game Over, Man!",G5,5.4,14
+"How It Ends",G5,5.0,15
+"Earth and Blood",G5,4.9,16
+Sentinelle,G5,4.7,17
+"We Can Be Heroes",G5,4.7,17
+"All Because of You",G5,4.2,19
+Drive,G5,3.5,20
+Ludo,G6,7.6,1
+"The Fundamentals of Caring",G6,7.3,2
+Seventeen,G6,7.2,3
+"The 40-Year-Old Version",G6,7.2,3
+"The Christmas Chronicles",G6,7.0,5
+"Rose Island",G6,7.0,5
+"The Lonely Island Presents: The Unauthorized Bash Brothers Experience",G6,6.9,7
+Pagglait,G6,6.9,7
+"The Meyerowitz Stories (New and Selected)",G6,6.9,7
+"Death to 2020",G6,6.8,10
+"Brij Mohan Amar Rahe",G6,6.8,10
+Tallulah,G6,6.7,12
+"Just Another Christmas",G6,6.7,12
+"Bad Trip",G6,6.6,14
+Chopsticks,G6,6.5,15
+"The Incredible Jessica James",G6,6.5,15
+"The Heartbreak Club",G6,6.4,17
+"Nappily Ever After",G6,6.4,17
+"Get the Goat",G6,6.3,19
+"Feel the Beat",G6,6.3,19
+"The Laundromat",G6,6.3,19
+"The Babysitter",G6,6.3,19
+"Porta dos Fundos: The Last Hangover",G6,6.3,19
+"Crazy Awesome Teachers",G6,6.2,24
+"Have You Ever Seen Fireflies?",G6,6.2,24
+"Win It All",G6,6.2,24
+"Between Two Ferns: The Movie",G6,6.1,27
+"Like Father",G6,6.1,27
+Otherhood,G6,6.1,27
+"Work It",G6,6.1,27
+"Murder Mystery",G6,6.0,31
+"The Christmas Chronicles: Part Two",G6,6.0,31
+"War Machine",G6,6.0,31
+"The Polka King",G6,5.9,34
+15-Aug,G6,5.8,35
+"Candy Jar",G6,5.8,35
+"Rajma Chawal",G6,5.8,35
+"Small Crimes",G6,5.8,35
+"The After Party",G6,5.8,35
+"The Babysitter: Killer Queen",G6,5.8,35
+"El Camino Christmas",G6,5.7,41
+Lionheart,G6,5.7,41
+"Little Evil",G6,5.7,41
+"The Wrong Missy",G6,5.7,41
+"Yes Day",G6,5.7,41
+"Bomb Scared",G6,5.6,46
+"Brahman Naman",G6,5.6,46
+"Double Dad",G6,5.6,46
+"The Last Laugh",G6,5.6,46
+"The Sleepover",G6,5.6,46
+"A Very Murray Christmas",G6,5.5,51
+"Get the Grift",G6,5.5,51
+"House Arrest",G6,5.5,51
+"Step Sisters",G6,5.5,51
+"The Legacy of a Whitetail Deer Hunter",G6,5.5,51
+"The Package",G6,5.5,51
+"Unicorn Store",G6,5.5,51
+"Wine Country",G6,5.5,51
+"A Babysitter's Guide to Monster Hunting",G6,5.4,59
+"Despite Everything",G6,5.4,59
+Naked,G6,5.4,59
+"Back to School",G6,5.3,62
+#REALITYHIGH,G6,5.2,63
+"Tall Girl",G6,5.2,63
+"Handsome: A Netflix Mystery Movie",G6,5.2,63
+"Sandy Wexler",G6,5.2,63
+"The Week Of",G6,5.2,63
+Ibiza,G6,5.2,63
+"Hubie Halloween",G6,5.2,63
+"Girlfriend's Day",G6,5.2,63
+"Father of the Year",G6,5.2,63
+Dude,G6,5.1,72
+"Coffee & Kareem",G6,5.1,72
+"Airplane Mode",G6,5.0,74
+"The Main Event",G6,4.8,75
+"Take the 10",G6,4.8,75
+"5 Star Christmas",G6,4.6,77
+"Porta dos Fundos: The First Temptation of Christ",G6,4.6,77
+"The Players",G6,4.6,77
+"Seriously Single",G6,4.5,80
+"The Misadventures of Hedi and Cokeman",G6,4.5,80
+"Thunder Force",G6,4.4,82
+Sextuplets,G6,4.4,82
+"What Happened to Mr. Cha?",G6,4.3,84
+"Sardar Ka Grandson",G6,4.1,85
+"Leyla Everlasting",G6,3.7,86
+"Marriage Story",G7,7.9,1
+"The Trial of the Chicago 7",G7,7.8,2
+"The Irishman",G7,7.8,2
+Roma,G7,7.7,4
+"Beasts of No Nation",G7,7.7,4
+"The Two Popes",G7,7.6,6
+"Yeh Ballet",G7,7.6,6
+"On My Skin",G7,7.3,8
+"The Ballad of Buster Scruggs",G7,7.3,8
+"I'm No Longer Here",G7,7.3,8
+"El Camino: A Breaking Bad Movie",G7,7.3,8
+"The Disciple",G7,7.2,12
+Soni,G7,7.2,12
+"First They Killed My Father",G7,7.2,12
+Paddleton,G7,7.2,12
+"Private Life",G7,7.2,12
+Sometimes,G7,7.2,12
+"Pieces of a Woman",G7,7.1,18
+"The White Tiger",G7,7.1,18
+"The Dig",G7,7.1,18
+Ferry,G7,7.1,18
+"Derren Brown: Sacrifice",G7,7.1,18
+Beats,G7,7.1,18
+"Ma Rainey's Black Bottom",G7,7.0,24
+"The Highwaymen",G7,6.9,25
+"I Don't Feel at Home in This World Anymore",G7,6.9,25
+"7 aÃ±os",G7,6.8,27
+22-Jul,G7,6.8,27
+"To the Bone",G7,6.8,27
+"The Other Side of the Wind",G7,6.8,27
+"The Life Ahead",G7,6.8,27
+"The Boys in the Band",G7,6.8,27
+"Serious Men",G7,6.8,27
+"Paper Lives",G7,6.7,34
+Upstarts,G7,6.7,34
+"Blue Miracle",G7,6.7,34
+"Ajeeb Daastaans",G7,6.7,34
+"Hillbilly Elegy",G7,6.7,34
+"Imperial Dreams",G7,6.7,34
+Moxie,G7,6.7,34
+"Night in Paradise",G7,6.7,34
+"The Crimes That Bind",G7,6.6,42
+Milestone,G7,6.6,42
+Tigertail,G7,6.5,44
+"What Did Jack Do?",G7,6.5,44
+"All Together Now",G7,6.5,44
+Monster,G7,6.5,44
+"Lust Stories",G7,6.5,44
+"Da 5 Bloods",G7,6.5,44
+"Nobody Knows I'm Here",G7,6.5,44
+"Walk. Ride. Rodeo.",G7,6.4,51
+"First Match",G7,6.4,51
+"Irreplaceable You",G7,6.4,51
+"Street Flow",G7,6.4,51
+"Concrete Cowboy",G7,6.3,55
+Benji,G7,6.3,55
+Cargo,G7,6.3,55
+Bright,G7,6.3,55
+"Music Teacher",G7,6.3,55
+Uncorked,G7,6.3,55
+"The Forest of Love",G7,6.3,55
+"Notes for My Son",G7,6.3,55
+"June & Kopi",G7,6.3,55
+"Alien Xmas",G7,6.2,64
+"High Flying Bird",G7,6.2,64
+Citation,G7,6.2,64
+"Below Zero",G7,6.2,64
+"The Land of Steady Habits",G7,6.2,64
+"The Killer",G7,6.1,69
+"Finding 'Ohana",G7,6.1,69
+"Tribhanga â€“ Tedhi Medhi Crazy",G7,6.1,69
+"Burning Sands",G7,6.1,69
+"Deidra & Laney Rob a Train",G7,6.1,69
+"Pee-wee's Big Holiday",G7,6.1,69
+"Rogue City",G7,6.1,69
+"Stuck Apart",G7,6.1,69
+"Tersanjung the Movie",G7,6.1,69
+"Forgive Us Our Debts",G7,6.0,78
+Lovefucked,G7,6.0,78
+Juanita,G7,6.0,78
+Amateur,G7,5.9,81
+"Horse Girl",G7,5.9,81
+"6 Balloons",G7,5.9,81
+"Class of '83",G7,5.8,84
+"What We Wanted",G7,5.8,84
+"All Day and a Night",G7,5.8,84
+"American Son",G7,5.8,84
+"Choked: Paisa Bolta Hai",G7,5.8,84
+"Dad Wanted",G7,5.7,89
+"Good Sam",G7,5.7,89
+Ã’lÃ²turÃ©,G7,5.5,91
+"Madame Claude",G7,5.4,92
+"Dolly Kitty Aur Woh Chamakte Sitare",G7,5.4,92
+"Who Would You Take to a Deserted Island?",G7,5.3,94
+"Gunjan Saxena: The Kargil Girl",G7,5.3,94
+XOXO,G7,5.3,94
+"The Beast",G7,5.2,97
+Firebrand,G7,5.2,97
+"Love Like the Falling Rain",G7,5.0,99
+"The Day of the Lord",G7,4.9,100
+"Holiday Rush",G7,4.9,100
+"The Ridiculous 6",G7,4.8,102
+"The Binding",G7,4.7,103
+"Finding Agnes",G7,4.7,103
+"The Call",G7,4.1,105
+Anima,G8,7.7,1
+"Jingle Jangle: A Christmas Journey",G8,6.5,2
+"Eurovision Song Contest: The Story of Fire Saga",G8,6.5,2
+"Como CaÃ­do del Cielo",G8,6.4,4
+"The Prom",G8,5.9,5
+"A Week Away",G8,5.7,6
+"Been So Long",G8,5.5,7
+"Dolly Parton's Christmas on the Square",G8,5.2,8
+Paradox,G8,3.9,9
+Bulbbul,G9,6.6,1
+"Gerald's Game",G9,6.5,2
+1922,G9,6.3,3
+Apostle,G9,6.3,3
+"The Perfection",G9,6.1,5
+Cam,G9,5.9,6
+"Army of the Dead",G9,5.9,6
+Eli,G9,5.7,8
+"Vampires vs. the Bronx",G9,5.6,9
+"In the Tall Grass",G9,5.4,10
+"Things Heard & Seen",G9,5.3,11
+"Ghost Lab",G9,5.2,12
+Cadaver,G9,5.1,13
+"Nobody Sleeps in the Woods Tonight",G9,4.8,14
+"I Am the Pretty Thing That Lives in the House",G9,4.6,15
+Rattlesnake,G9,4.6,15
+"Death Note",G9,4.4,17
+"Ghost Stories",G9,4.3,18
+"The Open House",G9,3.2,19
